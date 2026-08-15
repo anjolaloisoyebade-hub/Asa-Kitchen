@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reserve.css">
+    <title>Reservations.com</title>
+</head>
+<body>
+    <div class="container">
+
+    <h2>
+        <span>Àṣà</span> Kitchen
+    </h2>
+
+    <div class="navbar_toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+
+    <div class="links-page">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="reserve.html" class="active">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+</div>
+
+
+<!-- ================================
+     RESERVATION SECTION
+================================ -->
+
+<section class="reservation-section">
+
+    <div class="reservation-heading">
+
+        <span>ÀṢÀ KITCHEN</span>
+
+        <h1>Reserve Your Table</h1>
+
+        <p>
+            Join us for an unforgettable Nigerian fine-dining
+            experience, where tradition meets modern elegance.
+        </p>
+
+    </div>
+
+
+    <!-- RESERVATION FORM -->
+
+   <div class="reservation-box">
+
+    <!-- STEP INDICATOR -->
+
+    <div class="steps">
+
+        <div class="step active">
+            <span>1</span>
+            <p>Table</p>
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step">
+            <span>2</span>
+            <p>Details</p>
+        </div>
+
+        <div class="step-line"></div>
+
+        <div class="step">
+            <span>3</span>
+            <p>Confirm</p>
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         STEP 1
+    ========================== -->
+
+    <div class="reservation-step active" id="step1">
+
+        <h2>Choose Your Table</h2>
+
+        <p class="step-description">
+            Select your preferred date, time and number of guests.
+        </p>
+
+
+        <div class="form-group">
+
+            <label for="date">
+                Date
+            </label>
+
+            <input
+                type="date"
+                id="date"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="time">
+                Time
+            </label>
+
+            <select id="time" required>
+
+                <option value="">
+                    Select a time
+                </option>
+
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+                <option value="9:00 PM">9:00 PM</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="guests">
+                Number of Guests
+            </label>
+
+            <select id="guests" required>
+
+                <option value="">
+                    Select number of guests
+                </option>
+
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+
+            </select>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="next-btn"
+            id="nextStep1"
+        >
+            Continue
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         STEP 2
+    ========================== -->
+
+    <div class="reservation-step" id="step2">
+
+        <h2>Your Information</h2>
+
+        <p class="step-description">
+            Tell us a little about yourself so we can prepare
+            for your visit.
+        </p>
+
+
+        <div class="form-group">
+
+            <label for="name">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="email">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email address"
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="phone">
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="request">
+                Special Request
+                <span>(Optional)</span>
+            </label>
+
+            <textarea
+                id="request"
+                placeholder="Birthday, anniversary, dietary request..."
+                rows="4"
+            ></textarea>
+
+        </div>
+
+
+        <div class="reservation-buttons">
+
+            <button
+                type="button"
+                class="back-btn"
+                id="backStep2"
+            >
+                Back
+            </button>
+
+            <button
+                type="button"
+                class="next-btn"
+                id="nextStep2"
+            >
+                Continue
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         STEP 3
+    ========================== -->
+
+    <div class="reservation-step" id="step3">
+
+        <h2>Confirm Your Reservation</h2>
+
+        <p class="step-description">
+            Please review your reservation details before confirming.
+        </p>
+
+
+        <div class="confirmation-details">
+
+            <div class="confirmation-item">
+                <span>Date</span>
+                <strong id="confirmDate">—</strong>
+            </div>
+
+            <div class="confirmation-item">
+                <span>Time</span>
+                <strong id="confirmTime">—</strong>
+            </div>
+
+            <div class="confirmation-item">
+                <span>Guests</span>
+                <strong id="confirmGuests">—</strong>
+            </div>
+
+            <div class="confirmation-item">
+                <span>Full Name</span>
+                <strong id="confirmName">—</strong>
+            </div>
+
+            <div class="confirmation-item">
+                <span>Email</span>
+                <strong id="confirmEmail">—</strong>
+            </div>
+
+            <div class="confirmation-item">
+                <span>Phone</span>
+                <strong id="confirmPhone">—</strong>
+            </div>
+
+            <div class="confirmation-item special-request">
+
+                <span>Special Request</span>
+
+                <strong id="confirmRequest">
+                    None
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="reservation-buttons">
+
+            <button
+                type="button"
+                class="back-btn"
+                id="backStep3"
+            >
+                Back
+            </button>
+
+            <button
+                type="button"
+                class="next-btn"
+                id="confirmReservation"
+            >
+                Confirm Reservation
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     FINAL SUCCESS
+========================= -->
+
+<div class="reservation-step" id="confirmation">
+
+    <div class="success-icon">
+        ✓
+    </div>
+
+    <h2>Reservation Confirmed</h2>
+
+    <p class="step-description">
+        Thank you for choosing Àṣà Kitchen.
+        Your reservation has been successfully confirmed.
+    </p>
+
+    <div class="success-details">
+
+        <p>
+            <span>Date</span>
+            <strong id="successDate">—</strong>
+        </p>
+
+        <p>
+            <span>Time</span>
+            <strong id="successTime">—</strong>
+        </p>
+
+        <p>
+            <span>Guests</span>
+            <strong id="successGuests">—</strong>
+        </p>
+
+    </div>
+
+    <p class="success-message">
+        We look forward to welcoming you.
+    </p>
+
+    <button
+        type="button"
+        class="next-btn"
+        id="doneButton"
+    >
+        Done
+    </button>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Restaurant -->
+        <div class="footer-section">
+            <h2><span>Àṣà</span> Kitchen</h2>
+            <p>
+                Elevated Nigerian cuisine, crafted with tradition,
+                passion, and a modern touch. <br>
+                We are expecting you to come and Dine with Us.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Explore</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="reserve.html">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div class="footer-section">
+            <h3>Opening Hours</h3>
+
+            <p>Monday – Thursday</p>
+            <p>10:00 AM – 10:00 PM</p>
+
+            <p>Friday – Saturday</p>
+            <p>10:00 AM – 12:00 AM</p>
+
+            <p>Sunday</p>
+            <p>12:00 PM – 9:00 PM</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">  
+            <h3>Contact</h3>
+
+            <p>Lagos, Nigeria</p>
+            <p>+234 707 711 6900</p>
+            <p>tobenzin@asakitchen.com</p>
+
+            <div class="socials">
+                <a href="https://www.instagram.com">Instagram</a>
+                <a href="https://www.facebook.com">Facebook</a>
+                <a href="https://web.whatsapp.com">WhatsApp</a>  
+                <a href="https://x.com">Twitter (X)</a>  
+                
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Àṣà Kitchen. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+
+    <script src="index.js"></script>
+</body>
+</html>
