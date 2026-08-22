@@ -117,9 +117,6 @@ body {
 }
 
 
-/* ================================
-   CHEF IMAGE
-================================ */
 
 .story-image {
     width: 100%;
@@ -146,9 +143,7 @@ body {
 }
 
 
-/* ================================
-   STORY CONTENT
-================================ */
+
 
 .story-content {
     max-width: 600px;
@@ -215,7 +210,7 @@ body {
 }
 
 
-/* HEADING */
+
 
 .values-heading {
     max-width: 650px;
@@ -254,7 +249,6 @@ body {
 }
 
 
-/* VALUES CONTAINER */
 
 .values-container {
     max-width: 1100px;
@@ -269,7 +263,6 @@ body {
 }
 
 
-/* VALUE CARD */
 
 .value-card {
     border: 1px solid rgba(212, 175, 55, 0.5);
@@ -288,7 +281,7 @@ body {
 }
 
 
-/* NUMBER */
+
 
 .value-number {
     color: #d4af37;
@@ -303,7 +296,6 @@ body {
 }
 
 
-/* TITLE */
 
 .value-card h2 {
     color: #f8f5ee;
@@ -316,7 +308,7 @@ body {
 }
 
 
-/* TEXT */
+
 
 .value-card p {
     color: #d6d6d0;
@@ -327,9 +319,7 @@ body {
 
     line-height: 1.8;
 }
-/* ================================
-   PHOTO GALLERY
-================================ */
+
 
 .gallery-section {
     background-color: #f8f5ee;
@@ -338,7 +328,7 @@ body {
 }
 
 
-/* HEADING */
+
 
 .gallery-heading {
     max-width: 650px;
@@ -379,9 +369,7 @@ body {
 }
 
 
-/* ================================
-   MASONRY GALLERY
-================================ */
+
 
 .gallery-grid {
     max-width: 1200px;
@@ -502,11 +490,6 @@ body {
 }
 
 
-
-
-/* ================================
-   TABLET
-================================ */
 
 @media (max-width: 900px) {
 

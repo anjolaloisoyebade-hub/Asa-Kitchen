@@ -69,7 +69,7 @@ ul li a{
 
 .bar{
     width: 28px;
-    height: 3px;
+    height: 2px;
     background: white;
     margin: 4px 0;
 }
@@ -77,12 +77,9 @@ ul li a{
     position: absolute;
     top: 0;
     left: 0;
-
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
     z-index: -2;
 }
 .overlay{
@@ -186,8 +183,6 @@ ul li a{
 }
 
 
-/* IMAGE */
-
 .menu-image {
     width: 100%;
     height: 80%;
@@ -202,7 +197,7 @@ ul li a{
 }
 
 
-/* CONTENT */
+
 
 .menu-content {
     padding: 80px 70px;
@@ -213,7 +208,7 @@ ul li a{
 }
 
 
-/* SMALL TITLE */
+
 
 .menu-small-title {
     color: #c8a45d;
@@ -228,50 +223,39 @@ ul li a{
 }
 
 
-/* HEADING */
+
 
 .menu-content h2 {
     color: #f8f5ee;
-
     font-family: "Poppins", sans-serif;
-
     font-size: 55px;
-
     text-transform: uppercase;
-
     margin: 0 0 25px;
 }
 
 
-/* DESCRIPTION */
+
 
 .menu-content > p {
     color: #ddd8ce;
-
     font-family: "Poppins", sans-serif;
-
     font-size: 15px;
-
     line-height: 1.9;
-
     max-width: 550px;
 }
 
 
-/* GOLD LINE */
+
 
 .menu-line {
     width: 70px;
-
     height: 1px;
-
     background-color: #c8a45d;
-
     margin: 35px 0;
 }
 
 
-/* EXPERIENCE */
+
 
 .menu-experience {
     margin-bottom: 30px;
@@ -279,85 +263,54 @@ ul li a{
 
 .menu-experience h3 {
     color: #c8a45d;
-
      font-family: "Poppins", sans-serif;
-
     font-size: 22px;
-
     margin-bottom: 18px;
 }
 
 
-/* MENU ITEMS */
-
 .menu-item {
     display: flex;
-
     justify-content: space-between;
-
     gap: 30px;
-
     padding: 12px 0;
-
     border-bottom: 1px solid rgba(200, 164, 93, 0.25);
-
     color: #f8f5ee;
-
     font-family: "Poppins", sans-serif;
-
     font-size: 14px;
 }
 
 .menu-item span:last-child {
     color: #c8a45d;
-
     white-space: nowrap;
 }
 
 
-/* BUTTON */
-
 .menu-button {
     display: inline-block;
-
     width: fit-content;
-
     margin-top: 15px;
-
     padding: 14px 28px;
-
     background-color: #c8a45d;
-
     color: #123524;
-
     text-decoration: none;
-
     font-family: "Poppins", sans-serif;
-
     font-weight: 600;
-
     transition: 0.3s ease;
 }
 
 .menu-button:hover {
     background-color: transparent;
-
     color: #c8a45d;
-
     border: 1px solid #c8a45d;
 }
 .private-events {
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     min-height: 650px;
-
     background-color: #123524;
 }
 
-
-/* IMAGE */
 
 .private-image {
     width: 100%;
@@ -370,65 +323,45 @@ ul li a{
 .private-image img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
 }
 
 
-/* CONTENT */
-
 .private-content {
     padding: 80px;
-
     display: flex;
     flex-direction: column;
-
     justify-content: center;
     align-items: flex-start;
 }
 
 
-/* SMALL TEXT */
-
 .private-content span {
     color: #c8a45d;
-
     font-family: "Poppins", sans-serif;
-
     font-size: 12px;
-
     letter-spacing: 4px;
-
     margin-bottom: 15px;
 }
 
 
-/* HEADING */
 
 .private-content h2 {
     color: #f8f5ee;
-
     font-family: "Poppins", sans-serif;
-
-    font-size: 52px;
-
+   font-size: 52px;
     margin: 0 0 25px;
 }
 
 
-/* DESCRIPTION */
+
 
 .private-content p {
     color: #ddd8ce;
-
-    font-family: "Poppins", sans-serif;
-
+ font-family: "Poppins", sans-serif;
     font-size: 15px;
-
     line-height: 1.9;
-
     max-width: 500px;
-
     margin-bottom: 35px;
 }
 
@@ -436,11 +369,8 @@ ul li a{
 
 .about-section {
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     min-height: 700px;
-
     background-color: #f8f5ee;
 }
 
@@ -449,47 +379,34 @@ ul li a{
 
 .about-content {
     padding: 90px 80px;
-
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
 }
 
 
-/* SMALL TITLE */
 
 .about-label {
     color: #b88a2a;
-
     font-family: "Poppins", sans-serif;
-
     font-size: 12px;
-
-    letter-spacing: 4px;
-
+   letter-spacing: 4px;
     margin-bottom: 20px;
 }
 
 
-/* MAIN HEADING */
+
 
 .about-content h2 {
     color: #123524;
-
     font-family: "Poppins", sans-serif;
     font-size: 52px;
-
     line-height: 1.15;
-
     margin: 0 0 30px;
-
     max-width: 600px;
 }
 
 
-/* PARAGRAPHS */
 
 .about-content p {
     color: #4d554e;
@@ -501,7 +418,7 @@ ul li a{
 }
 
 
-/* BUTTON */
+
 
 .about-btn {
     width: fit-content;
@@ -541,7 +458,7 @@ ul li a{
 }
 
 
-/* IMAGE OVERLAY */
+
 
 .about-image::after {
     content: "";
@@ -555,7 +472,7 @@ ul li a{
 }
 
 
-/* TEXT ON IMAGE */
+
 
 .about-image-text {
     position: absolute;
@@ -581,7 +498,7 @@ ul li a{
 }
 
 
-/* BUTTON */
+
 
 .private-btn {
     padding: 15px 32px;

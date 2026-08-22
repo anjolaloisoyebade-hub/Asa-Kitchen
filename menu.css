@@ -103,14 +103,10 @@ body {
 
 .bar {
     display: block;
-
     width: 28px;
     height: 3px;
-
     margin: 4px 0;
-
     background-color: white;
-
     border-radius: 3px;
 }
 
@@ -118,9 +114,7 @@ body {
 
 .menu-section {
     min-height: 100vh;
-
     padding: 100px 6%;
-
     background-color: #f8f5ee;
 }
 

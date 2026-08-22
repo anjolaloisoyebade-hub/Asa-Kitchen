@@ -11,7 +11,6 @@ else if (hour >= 12 && hour < 18) {
 else {
     search = "Nigerian dinner food";
 }
-
 fetch(`https://api.unsplash.com/photos/random?query=${search}&client_id=rdbLsm-fPsLJwVV0qnDK-G9NVVhuDLBqIJOIekY2bzQ`)
     .then(response => response.json())
     .then(data => {
@@ -50,19 +49,13 @@ filterButtons.forEach(function (button) {
         const category = button.dataset.category;
 
 
-        // Remove active from all buttons
-
         filterButtons.forEach(function (btn) {
             btn.classList.remove("active");
         });
 
-
-        // Add active to the button we clicked
-
         button.classList.add("active");
 
 
-        // Check every food card
 
        dishCards.forEach(function (card) {
 
@@ -97,14 +90,12 @@ const backStep2 = document.getElementById("backStep2");
 const backStep3 = document.getElementById("backStep3");
 
 
-// GET THE STEP INDICATORS
+
 
 const steps = document.querySelectorAll(".steps .step");
 
 
-// ================================
-// STEP 1 → STEP 2
-// ================================
+
 
 nextStep1.addEventListener("click", function () {
 
@@ -119,15 +110,12 @@ nextStep1.addEventListener("click", function () {
         return;
     }
 
-
-    // Hide Step 1
     step1.classList.remove("active");
 
-    // Show Step 2
+ 
     step2.classList.add("active");
 
 
-    // Move indicator to Step 2
 
     steps[0].classList.remove("active");
     steps[1].classList.add("active");
@@ -135,9 +123,6 @@ nextStep1.addEventListener("click", function () {
 });
 
 
-// ================================
-// STEP 2 → STEP 1
-// ================================
 
 backStep2.addEventListener("click", function () {
 
@@ -146,7 +131,6 @@ backStep2.addEventListener("click", function () {
     step1.classList.add("active");
 
 
-    // Move indicator back to Step 1
 
     steps[1].classList.remove("active");
     steps[0].classList.add("active");
@@ -154,9 +138,6 @@ backStep2.addEventListener("click", function () {
 });
 
 
-// ================================
-// STEP 2 → STEP 3
-// ================================
 
 nextStep2.addEventListener("click", function () {
 
@@ -173,23 +154,20 @@ nextStep2.addEventListener("click", function () {
     }
 
 
-    // Hide Step 2
+
 
     step2.classList.remove("active");
 
 
-    // Show Step 3
 
     step3.classList.add("active");
 
-
-    // Move indicator to Step 3
 
     steps[1].classList.remove("active");
     steps[2].classList.add("active");
 
 
-    // PUT INFORMATION INTO CONFIRMATION
+
 
     document.getElementById("confirmDate").textContent =
         document.getElementById("date").value;
@@ -228,9 +206,7 @@ nextStep2.addEventListener("click", function () {
 });
 
 
-// ================================
-// STEP 3 → STEP 2
-// ================================
+
 
 backStep3.addEventListener("click", function () {
 
@@ -239,7 +215,6 @@ backStep3.addEventListener("click", function () {
     step2.classList.add("active");
 
 
-    // Move indicator back to Step 2
 
     steps[2].classList.remove("active");
     steps[1].classList.add("active");
@@ -256,14 +231,11 @@ const confirmation =
 
 confirmReservation.addEventListener("click", function () {
 
-    // Hide Step 3
     step3.classList.remove("active");
 
-    // Show Confirmation
+ 
     confirmation.classList.add("active");
 
-
-    // Put reservation information on success screen
 
     document.getElementById("successDate").textContent =
         document.getElementById("date").value;

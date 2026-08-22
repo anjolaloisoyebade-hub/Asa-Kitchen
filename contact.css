@@ -119,9 +119,7 @@ body {
 }
 
 
-/* =================================
-   HEADING
-================================= */
+
 
 .contact-heading {
     max-width: 650px;
@@ -162,9 +160,7 @@ body {
 }
 
 
-/* =================================
-   MAIN CONTACT CONTAINER
-================================= */
+
 
 .contact-container {
     max-width: 1200px;
@@ -181,9 +177,6 @@ body {
 }
 
 
-/* =================================
-   CONTACT INFORMATION
-================================= */
 
 .contact-info {
     background-color: #123524;
@@ -214,9 +207,7 @@ body {
 }
 
 
-/* =================================
-   CONTACT ITEMS
-================================= */
+
 
 .contact-item {
     display: flex;
@@ -269,10 +260,6 @@ body {
 }
 
 
-/* =================================
-   OPENING HOURS
-================================= */
-
 .opening-hours {
     margin-top: 35px;
 
@@ -318,9 +305,7 @@ body {
 }
 
 
-/* =================================
-   SOCIALS
-================================= */
+
 
 .contact-socials {
     margin-top: 30px;
@@ -361,9 +346,6 @@ body {
 }
 
 
-/* =================================
-   MAP
-================================= */
 
 .contact-map {
     min-height: 650px;
@@ -471,7 +453,7 @@ body {
 
 @media (max-width: 768px) {
 
-    /* NAVBAR */
+
 
     .container {
         min-height: 70px;
@@ -479,7 +461,6 @@ body {
     }
 
 
-    /* LOGO */
 
     .container h2 {
         font-size: 24px;
@@ -496,14 +477,12 @@ body {
     }
 
 
-    /* HIDE DESKTOP LINKS */
 
     .links-page {
         display: none;
     }
 
 
-    /* OPEN MOBILE MENU */
 
     .links-page.active {
         position: absolute;
